@@ -12,7 +12,7 @@
 
 ### [MiniLoRA](https://github.com/slate-zyc/MiniLoRA) · 中文医疗问答 LoRA 消融与评测
 
-比较 LoRA rank 和训练样本量，并在同一份 100 题测试集上用 AI Judge 评测基座和两个 LoRA 模型。在三个模型都获得完整评分的 45 道题上，验证损失最低的 LoRA 配置平均总分最低。
+比较 LoRA rank 和训练样本量，并在同一份 100 题测试集上用 AI Judge 评测基座和两个 LoRA 模型。五组消融中，`rank8_5000` 的验证损失最低。在三个模型都获得完整评分的 45 道题上，它比原始 LoRA 平均低 0.69 分（满分 8 分），分差主要来自重复控制和可读性。
 
 [消融结果](https://github.com/slate-zyc/MiniLoRA/blob/main/results/lora_ablation_summary.csv) · [同题评测与配对 Bootstrap](https://github.com/slate-zyc/MiniLoRA/blob/main/model_eval/results/test_all_models/temp0.3_length256_repeat1.1/score_summary.md)
 
